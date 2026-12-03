@@ -1,0 +1,4 @@
+product_id,name,price,image_key,description_key
+P101,Bamboo Travel Mug,499.00,catalog/P101.jpg,catalog/P101.txt
+P102,Cotton Tote Bag,299.00,catalog/P102.jpg,catalog/P102.txt
+P103,Steel Lunch Box,799.00,catalog/P103.jpg,catalog/P103.txt
